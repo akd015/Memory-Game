@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🧠 Memory Game</h1>
+        
+        <div class="game-info">
+            <div class="score">Moves: <span id="moves">0</span></div>
+            <div class="score">Matches: <span id="matches">0</span>/8</div>
+            <button class="reset-btn" onclick="resetGame()">New Game</button>
+        </div>
+
+        <div class="game-board" id="gameBoard"></div>
+    </div>
+
+    <div class="win-message" id="winMessage">
+        🎉 Congratulations! 🎉<br>
+        You won in <span id="finalMoves"></span> moves!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
